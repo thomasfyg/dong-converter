@@ -1,0 +1,310 @@
+/* Fonts, kept with the app so that it works offline. Both are under the SIL Open Font License 1.1 (see fonts/OFL-*.txt).
+   The Vietnamese files come first and the Latin ones last, as in the Fontsource packages they are from. */
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-condensed-vietnamese-500-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-condensed-latin-500-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-vietnamese-600-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-vietnamese-700-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215}
+@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/be-vietnam-pro-vietnamese-400-normal.woff2) format("woff2");unicode-range:U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2");unicode-range:U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215}
+@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/be-vietnam-pro-vietnamese-500-normal.woff2) format("woff2");unicode-range:U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/be-vietnam-pro-latin-500-normal.woff2) format("woff2");unicode-range:U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215}
+@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-vietnamese-600-normal.woff2) format("woff2");unicode-range:U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format("woff2");unicode-range:U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215}
+
+/* Layout idea: one phone screen that is one colour field. Sky on top holds the figures (the amount typed,
+   the big answer, then the same amount in Mexican pesos as a second, smaller line), a Ha Long Bay
+   scene (limestone islands, a junk under sail) takes the spare height, and the keypad sits on the water.
+   The whole field takes the colour of the dong note nearest the amount. Sun, sails and the 000 key share one gold. */
+:root{
+  /* the rate panel: a white shop sign */
+  --surface:#FFFFFF; --ink:#0E2229; --muted:#4C5F65; --line:#CBD5CE; --paper:#EEF2EC;
+  --warn:#8F4300; --on-accent:#FFFFFF;
+  /* the six polymer note colours, 10k to 500k: accent on the panel, and the note buttons */
+  --n10:#96690A; --n20:#2A63A8; --n50:#B8366F; --n100:#2C7A3E; --n200:#A84A27; --n500:#0E7888;
+  --c10:#96690A; --c20:#2A63A8; --c50:#B8366F; --c100:#2C7A3E; --c200:#A84A27; --c500:#0E7888;
+  /* each note as a scene, by day: s sky, f far islands in haze, w water, m islands in shade, d nearest rock and hull */
+  --s10:#7B5408; --f10:#BD8D2D; --w10:#654606; --m10:#4E3605; --d10:#2E1F03;
+  --s20:#265BA1; --f20:#7397C8; --w20:#204C87; --m20:#183B67; --d20:#0E233D;
+  --s50:#A5295F; --f50:#CB7E9F; --w50:#8A2350; --m50:#6A1B3D; --d50:#411025;
+  --s100:#236835; --f100:#50A767; --w100:#1D562C; --m100:#164222; --d100:#0D2714;
+  --s200:#9C3D20; --f200:#CA846E; --w200:#83331B; --m200:#632714; --d200:#3C170C;
+  --s500:#096573; --f500:#2EA2B4; --w500:#08535F; --m500:#06414A; --d500:#04272C;
+  --on-field:#FFFFFF; --soft:rgba(255,255,255,.8); --gold:#FFD25A; --disc:#FFF3CF;
+  --lit:rgba(255,255,255,.17); --warn-field:#FFE08A;
+  --key-bg:#FFFCF5; --key-ink:var(--near); --press-bg:var(--near); --press-ink:var(--on-field);
+  --night:0;
+  --sky:var(--s50); --far:var(--f50); --water:var(--w50); --mid:var(--m50); --near:var(--d50); --accent:var(--n50);
+  --focus:var(--on-field);
+  --display:"Barlow Condensed","Roboto Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --keyh:54px; --ans:92px; --entry:30px; --peso:36px; --scenemin:16px;
+  --gut:max(16px, calc(50% - 224px));
+  /* room for a notch, a status bar and a home bar; all 0 on screens without them */
+  --safe-t:env(safe-area-inset-top, 0px); --safe-b:env(safe-area-inset-bottom, 0px);
+  --safe-l:env(safe-area-inset-left, 0px); --safe-r:env(safe-area-inset-right, 0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    /* night: the same bay after dark, moon for sun */
+    --surface:#132125; --ink:#EEF4EF; --muted:#9DB1B3; --line:#27393E; --paper:#0A1417;
+    --warn:#FFB454; --on-accent:#0A1417;
+    --n10:#E3B341; --n20:#62A0EE; --n50:#F272AA; --n100:#62C276; --n200:#EE8455; --n500:#3CC3D6;
+    --s10:#4E3605; --f10:#6B501A; --w10:#372503; --m10:#231802; --d10:#120C01;
+    --s20:#183B67; --f20:#345682; --w20:#112A49; --m20:#0B1A2E; --d20:#060D18;
+    --s50:#6A1B3D; --f50:#8A385C; --w50:#4C132C; --m50:#320C1C; --d50:#1A070F;
+    --s100:#164222; --f100:#2E5F3B; --w100:#102F18; --m100:#0A1E0F; --d100:#050F08;
+    --s200:#632714; --f200:#834330; --w200:#471C0E; --m200:#2D1209; --d200:#170905;
+    --s500:#06414A; --f500:#1A5D67; --w500:#042E34; --m500:#031C20; --d500:#010F12;
+    --on-field:#F6F2E7; --soft:rgba(246,242,231,.76); --gold:#F7C857; --disc:#F3ECD2;
+    --lit:rgba(246,242,231,.12); --warn-field:#FFCF7A;
+    --key-bg:var(--far); --key-ink:var(--on-field); --press-bg:var(--on-field); --press-ink:var(--near);
+    --night:1;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  /* night: the same bay after dark, moon for sun */
+  --surface:#132125; --ink:#EEF4EF; --muted:#9DB1B3; --line:#27393E; --paper:#0A1417;
+  --warn:#FFB454; --on-accent:#0A1417;
+  --n10:#E3B341; --n20:#62A0EE; --n50:#F272AA; --n100:#62C276; --n200:#EE8455; --n500:#3CC3D6;
+  --s10:#4E3605; --f10:#6B501A; --w10:#372503; --m10:#231802; --d10:#120C01;
+  --s20:#183B67; --f20:#345682; --w20:#112A49; --m20:#0B1A2E; --d20:#060D18;
+  --s50:#6A1B3D; --f50:#8A385C; --w50:#4C132C; --m50:#320C1C; --d50:#1A070F;
+  --s100:#164222; --f100:#2E5F3B; --w100:#102F18; --m100:#0A1E0F; --d100:#050F08;
+  --s200:#632714; --f200:#834330; --w200:#471C0E; --m200:#2D1209; --d200:#170905;
+  --s500:#06414A; --f500:#1A5D67; --w500:#042E34; --m500:#031C20; --d500:#010F12;
+  --on-field:#F6F2E7; --soft:rgba(246,242,231,.76); --gold:#F7C857; --disc:#F3ECD2;
+  --lit:rgba(246,242,231,.12); --warn-field:#FFCF7A;
+  --key-bg:var(--far); --key-ink:var(--on-field); --press-bg:var(--on-field); --press-ink:var(--near);
+  --night:1;
+  color-scheme:dark;
+}
+:root[data-note="10"]{--sky:var(--s10);--far:var(--f10);--water:var(--w10);--mid:var(--m10);--near:var(--d10);--accent:var(--n10)}
+:root[data-note="20"]{--sky:var(--s20);--far:var(--f20);--water:var(--w20);--mid:var(--m20);--near:var(--d20);--accent:var(--n20)}
+:root[data-note="100"]{--sky:var(--s100);--far:var(--f100);--water:var(--w100);--mid:var(--m100);--near:var(--d100);--accent:var(--n100)}
+:root[data-note="200"]{--sky:var(--s200);--far:var(--f200);--water:var(--w200);--mid:var(--m200);--near:var(--d200);--accent:var(--n200)}
+:root[data-note="500"]{--sky:var(--s500);--far:var(--f500);--water:var(--w500);--mid:var(--m500);--near:var(--d500);--accent:var(--n500)}
+
+*,*::before,*::after{box-sizing:border-box}
+/* The page is as high as the screen that is really there (dvh), so nothing hides under a browser bar.
+   No rubber-band scrolling, and no double-tap zoom; pinch zoom still works. */
+html,body{margin:0;height:100%}
+html{
+  background:linear-gradient(var(--sky) 50%,var(--water) 50%);
+  overscroll-behavior:none;touch-action:manipulation;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%;
+}
+body{
+  height:100dvh;
+  background:var(--water);color:var(--on-field);
+  font-family:var(--body);font-size:14px;line-height:1.3;
+  overflow-x:hidden;overflow-y:auto;overscroll-behavior:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .3s;
+}
+button{font:inherit;color:inherit;margin:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer;
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+a{color:inherit}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+svg{display:block}
+[hidden]{display:none !important}
+
+.app{height:100%;display:flex;flex-direction:column;background:var(--water);transition:background-color .3s}
+
+/* the field: sky, figures, scene, rate line on the water */
+.read{flex:1 0 auto;position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--sky);transition:background-color .3s}
+/* the sky runs up behind the status bar; the bar's own row starts below it */
+.top{flex:none;box-sizing:content-box;height:44px;padding:calc(8px + var(--safe-t)) var(--gut) 0;display:flex;align-items:center;gap:8px}
+.top,.readout,.rate,.pad{padding-left:max(var(--gut),var(--safe-l));padding-right:max(var(--gut),var(--safe-r))}
+.mark{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+.mark b{font-family:var(--display);font-weight:700;font-size:20px;line-height:1;letter-spacing:.08em;text-transform:uppercase}
+.mark span{font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.swap{
+  flex:none;height:44px;padding:0 16px 0 13px;display:flex;align-items:center;gap:8px;
+  background:var(--on-field);color:var(--near);border:0;border-radius:22px;
+  font-weight:600;font-size:14px;
+}
+.swap svg{color:var(--sky)}
+/* install: a small round button beside Swap, shown only where the app can be installed and isn't yet */
+.get{flex:none;width:44px;height:44px;padding:0;display:flex;align-items:center;justify-content:center;background:var(--lit);color:var(--on-field);border:0;border-radius:22px}
+.get:active{background:var(--mid)}
+
+.readout{flex:none;position:relative;z-index:1;display:flex;flex-direction:column;gap:2px;padding-top:4px;padding-bottom:4px}
+.entry,.answer,.peso{white-space:nowrap;overflow:hidden;font-family:var(--display);font-variant-numeric:tabular-nums}
+.entry{font-size:var(--entry);line-height:1.1;font-weight:500;color:var(--soft);display:flex;align-items:baseline;gap:.25em}
+.entry .num{color:var(--on-field);font-weight:600}
+.entry .num.zero{color:var(--soft)}
+.caret{align-self:center;width:2px;height:.85em;background:var(--gold);margin-left:-.12em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tag{align-self:center;font-family:var(--body);font-size:13px;font-weight:500;line-height:1;padding:4px 8px;border:1px solid var(--soft);border-radius:11px;color:var(--on-field)}
+.answer{font-size:var(--ans);line-height:.95;font-weight:700;letter-spacing:-.01em;margin:0;color:var(--on-field)}
+.answer .pre{display:block;font-family:var(--body);font-size:14px;line-height:1.3;font-weight:500;letter-spacing:0;color:var(--soft)}
+.answer .u{font-size:max(13px,.42em);font-weight:600;letter-spacing:0;color:var(--gold)}
+.answer .u.before{margin-right:.12em;vertical-align:.72em}
+.answer .u.after{margin-left:.3em}
+/* the second figure: the same amount in Mexican pesos, always marked MX$ */
+.result{display:flex;flex-direction:column;gap:2px;min-width:0}
+.peso{font-size:var(--peso);line-height:1.05;font-weight:600;margin:0;color:var(--on-field)}
+.peso .u{font-size:max(13px,.6em);letter-spacing:.02em;margin-right:.14em;color:var(--gold)}
+.peso .pre{font-family:var(--body);font-size:14px;font-weight:500;color:var(--soft);margin-right:.5em}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* the scene takes the spare height; it is drawn below the figures, never behind them */
+.scene{flex:1 1 0;min-height:var(--scenemin);position:relative}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.scene path,.scene rect,.scene circle{transition:fill .3s}
+.k-far{fill:var(--far)} .k-mid{fill:var(--mid)} .k-near{fill:var(--near)} .k-water{fill:var(--water)}
+.k-lit{fill:var(--lit)} .k-gold{fill:var(--gold)} .k-disc{fill:var(--disc)} .k-sky{fill:var(--sky)} .k-on{fill:var(--on-field)}
+.k-line{fill:none;stroke:var(--near);stroke-linecap:round}
+.k-ripple{fill:none;stroke:var(--lit);stroke-width:2;stroke-linecap:round}
+.hz0{stop-color:var(--far);stop-opacity:0} .hz1{stop-color:var(--far);stop-opacity:.5}
+.by-night{opacity:var(--night)} .by-day{opacity:calc(1 - var(--night))}
+
+/* rate line, on the water */
+.rate{
+  flex:none;position:relative;z-index:1;min-height:44px;width:100%;padding-top:3px;padding-bottom:3px;text-align:left;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  background:var(--water);color:var(--on-field);border:0;font-size:13px;line-height:1.3;
+  transition:background-color .3s;
+}
+.rate:focus-visible{outline-offset:-4px}
+.rate .txt{min-width:0;display:flex;flex-wrap:wrap;column-gap:10px}
+.rate b{font-weight:600;white-space:nowrap}
+.rate .note{color:var(--soft);flex:1 1 100%}
+.rate.stale .note{color:var(--warn-field);font-weight:600}
+/* a calm mark for "no connection"; the rates shown are still the last good ones */
+.rate .off{display:inline-block;margin-left:8px;padding:0 7px;border:1px solid var(--soft);border-radius:9px;font-size:12px;line-height:16px;font-weight:500;color:var(--soft)}
+.rate svg{flex:none;width:28px;height:28px;padding:6px;border-radius:50%;background:var(--lit)}
+
+/* keypad, on the water */
+.pad{--padb:12px;flex:none;display:flex;flex-direction:column;gap:8px;padding-top:6px;padding-bottom:max(var(--padb),var(--safe-b))}
+.chips-cap{margin:0;font-size:13px;line-height:18px;color:var(--soft)}
+.chips{display:flex;gap:6px}
+.chip{
+  flex:1 1 0;min-width:0;height:44px;padding:0;
+  background:var(--c,var(--mid));color:#FFFFFF;border:0;border-radius:10px;
+  box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45);
+  font-family:var(--display);font-weight:600;font-size:18px;
+}
+.chip[data-n="10"],.chip[data-a="50"]{--c:var(--c10)} .chip[data-n="20"],.chip[data-a="10"]{--c:var(--c20)}
+.chip[data-n="50"],.chip[data-a="5"]{--c:var(--c50)} .chip[data-n="100"],.chip[data-a="100"]{--c:var(--c100)}
+.chip[data-n="200"],.chip[data-a="20"]{--c:var(--c200)} .chip[data-n="500"]{--c:var(--c500)}
+
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:var(--keyh);gap:6px}
+.key{
+  padding:0;display:flex;align-items:center;justify-content:center;
+  background:var(--key-bg);color:var(--key-ink);border:0;border-radius:14px;
+  box-shadow:0 2px 0 var(--near);
+  font-family:var(--display);font-weight:600;font-size:30px;line-height:1;
+  user-select:none;-webkit-user-select:none;
+  transition:background-color .3s,color .3s;
+}
+.key.fn{font-family:var(--body);font-size:15px;font-weight:600;background:var(--mid);color:var(--on-field)}
+.key.zero{grid-column:1 / span 3}
+.key.big{grid-column:4;grid-row:3 / span 2;background:var(--gold);color:var(--near);font-size:34px;font-weight:700}
+.key.big.point{font-size:56px;padding-bottom:.35em}
+.key:active,.key.hit,.key.big:active,.key.big.hit{background:var(--press-bg);color:var(--press-ink);box-shadow:none;transform:translateY(2px);transition:none}
+.chip:active,.chip.hit{background:#FFFFFF;color:var(--near)}
+.swap:active{background:var(--gold)}
+.rate:active{background:var(--mid)}
+
+/* rate panel */
+.veil{position:fixed;inset:0;z-index:10;display:flex;align-items:flex-end;justify-content:center;padding-top:var(--safe-t);background:rgba(6,14,17,.55)}
+.veil[hidden]{display:none}
+.sheet{
+  --focus:var(--accent);
+  width:100%;max-width:480px;max-height:100%;overflow-y:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border-radius:20px 20px 0 0;border-top:6px solid var(--accent);
+  padding:16px max(16px,var(--safe-r)) max(18px,var(--safe-b)) max(16px,var(--safe-l));display:flex;flex-direction:column;gap:12px;
+}
+.sheet:focus{outline:none}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sheet h2{margin:0;font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:.02em;text-wrap:balance}
+.x{flex:none;width:44px;height:44px;margin:-6px -8px -6px 0;display:flex;align-items:center;justify-content:center;background:transparent;border:0;border-radius:22px;color:var(--muted)}
+.sheet p{margin:0;max-width:62ch}
+.now b{font-family:var(--display);font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;display:block}
+.now span,.fine{color:var(--muted);font-size:13px}
+.now span{display:block}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:600}
+.row{display:flex;gap:8px}
+.row input{
+  flex:1 1 auto;min-width:0;height:48px;padding:0 12px;font-family:var(--display);font-size:24px;font-weight:600;
+  color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;
+}
+.btn{height:48px;padding:0 18px;border-radius:12px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.btn.go{background:var(--accent);color:var(--on-accent);border-color:transparent}
+.btn.wide{width:100%}
+.btn[hidden]{display:none}
+.err{color:var(--warn);font-weight:600;font-size:13px}
+.err:empty{display:none}
+.fine a{color:var(--ink);text-underline-offset:2px}
+.check{display:flex;flex-direction:column;gap:6px}
+.check .fine:empty{display:none}
+.btn:disabled{opacity:.6;cursor:default}
+.btn:active{background:var(--paper)} .btn.go:active{background:var(--ink);color:var(--surface)}
+/* install help: lives in the panel, so it never covers the figures or the keys */
+.inst{display:flex;flex-direction:column;gap:8px;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.inst b{font-weight:600}
+.inst .row{justify-content:flex-end}
+.inst .btn{height:44px}
+.credit{padding-top:10px;border-top:1px solid var(--line)}
+
+/* height tiers (phone): the scene gives way first, then the figures and keys step down */
+@media (min-height:700px){ :root{--keyh:60px;--ans:104px;--entry:32px;--peso:40px;--scenemin:28px} }
+@media (min-height:800px){ :root{--keyh:66px;--ans:116px;--entry:34px;--peso:44px} }
+@media (max-height:660px){ .chips-cap{display:none} }
+@media (max-height:620px){ :root{--keyh:50px;--ans:64px;--entry:24px;--peso:30px;--scenemin:10px} .pad{--padb:10px} }
+@media (max-height:556px){ :root{--keyh:44px;--ans:52px;--entry:22px;--peso:28px} }
+
+/* wide screens: sky and scene on the left edge to edge, keypad on the water at the right */
+@media (min-width:880px) and (min-height:540px){
+  :root{--ans:120px;--entry:40px;--peso:50px;--keyh:64px;--scenemin:28px}
+  .app{display:grid;grid-template-columns:minmax(0,1fr) 420px}
+  .read{--gut:40px;min-height:0}
+  .top{height:44px;padding-top:calc(20px + var(--safe-t))}
+  .readout{padding-top:12px;padding-bottom:12px;gap:6px}
+  .result{gap:6px}
+  .rate{min-height:52px;font-size:15px;padding-bottom:max(3px,var(--safe-b))}
+  .rate .note{flex:0 1 auto}
+  .pad{--gut:32px;--padb:24px;justify-content:center;gap:12px;padding-top:24px}
+  .chip{height:48px}
+  .keys{gap:8px}
+  .key{font-size:34px}
+  .veil{align-items:center}
+  .sheet{border-radius:20px}
+}
+@media (min-width:880px) and (min-height:700px){
+  :root{--ans:168px;--entry:44px;--peso:60px;--keyh:84px}
+}
+
+/* a phone on its side: figures and scene on the left, keys on the right, so that it still fits without scrolling
+   on most phones; on the very shortest the page scrolls */
+@media (orientation:landscape) and (min-width:540px) and (max-height:539px){
+  :root{--keyh:46px;--ans:64px;--entry:24px;--peso:30px;--scenemin:10px}
+  .app{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,46%);min-height:100%;height:auto}
+  .read{min-height:0}
+  .read,.pad{--gut:16px}
+  .read .top,.read .readout,.read .rate{padding-right:16px}
+  .pad{--padb:10px;justify-content:center;padding-top:calc(8px + var(--safe-t));padding-left:8px;gap:6px}
+  .chips-cap{display:none}
+  .chip{height:40px;font-size:16px}
+  .rate{padding-bottom:max(3px,var(--safe-b))}
+  .veil{align-items:center}
+  .sheet{border-radius:20px;max-height:100%}
+}
+@media (orientation:landscape) and (min-width:540px) and (min-height:400px) and (max-height:539px){
+  :root{--keyh:54px}
+}
+@media (orientation:landscape) and (min-width:540px) and (max-height:359px){
+  :root{--keyh:40px;--ans:52px;--entry:22px;--peso:28px}
+  .chip{height:36px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important}
+  .caret{animation:none}
+}
