@@ -3,7 +3,7 @@
    TO PUBLISH A CHANGE: change any file, then change VERSION below. Phones fetch the whole new set in the background
    and use it the next time the app is opened. Nothing is refreshed file by file, so a phone never runs a mix of
    old and new files. */
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = "dong-" + VERSION;
 const PAGE = "./index.html";
 /* every file the app needs; one missing file fails the install and the old version stays */

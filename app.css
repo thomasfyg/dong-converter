@@ -134,7 +134,7 @@ svg{display:block}
 
 .readout{flex:none;position:relative;z-index:1;display:flex;flex-direction:column;gap:2px;padding-top:4px;padding-bottom:4px}
 .entry,.answer,.peso{white-space:nowrap;overflow:hidden;font-family:var(--display);font-variant-numeric:tabular-nums}
-.entry{font-size:var(--entry);line-height:1.1;font-weight:500;color:var(--soft);display:flex;align-items:baseline;gap:.25em}
+.entry{padding-bottom:.14em;margin-bottom:-.14em;font-size:var(--entry);line-height:1.1;font-weight:500;color:var(--soft);display:flex;align-items:baseline;gap:.25em}
 .entry .num{color:var(--on-field);font-weight:600}
 .entry .num.zero{color:var(--soft)}
 .caret{align-self:center;width:2px;height:.85em;background:var(--gold);margin-left:-.12em;animation:blink 1.1s steps(1) infinite}
